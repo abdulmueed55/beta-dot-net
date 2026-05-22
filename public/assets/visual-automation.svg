@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720">
+  <rect width="1100" height="720" rx="42" fill="#0d0717"/>
+  <g fill="none" stroke="#c084fc" stroke-opacity=".34"><path d="M180 220H920M180 360H920M180 500H920"/><path d="M310 140V580M550 140V580M790 140V580"/></g>
+  <g fill="#181023" stroke="#c6b7da" stroke-opacity=".32"><rect x="126" y="105" width="300" height="150" rx="28"/><rect x="674" y="105" width="300" height="150" rx="28"/><rect x="126" y="465" width="300" height="150" rx="28"/><rect x="674" y="465" width="300" height="150" rx="28"/><rect x="392" y="278" width="316" height="164" rx="32"/></g>
+  <g fill="#ede9fe" font-family="Arial" font-size="25" font-weight="800"><text x="190" y="190">LEADS</text><text x="752" y="190">CRM</text><text x="186" y="550">EMAIL</text><text x="754" y="550">REPORTS</text><text x="472" y="374">AUTOMATION</text></g>
+  <circle cx="550" cy="360" r="76" fill="#8b5cf6" opacity=".22"/><circle cx="550" cy="360" r="34" fill="#c084fc"/>
+  <text x="102" y="674" fill="#c6b7da" font-family="Arial" font-size="20">Pipelines • Forms • Calendars • Follow-up Flows</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" width="1100" height="720">
+  <defs>
+    <linearGradient id="silver" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5f0ff"/><stop offset="1" stop-color="#b9aacb"/></linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#8b5cf6" stroke-opacity=".18"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1100" height="720" rx="42" fill="#0d0716"/>
+  <rect width="1100" height="720" rx="42" fill="url(#grid)"/>
+  <path d="M0 560C230 430 356 651 581 508C781 382 838 462 1100 310V720H0Z" fill="#8b5cf6" opacity=".18"/>
+  <rect x="94" y="82" width="912" height="556" rx="28" fill="#161020" stroke="#6d5d80" stroke-opacity=".7"/>
+  <rect x="128" y="122" width="844" height="70" rx="18" fill="#0b0712" stroke="#c6b7da" stroke-opacity=".28"/>
+  <circle cx="166" cy="157" r="10" fill="#c084fc"/><circle cx="197" cy="157" r="10" fill="#a78bfa"/><circle cx="228" cy="157" r="10" fill="#ede9fe"/>
+  <rect x="143" y="229" width="438" height="56" rx="14" fill="#ede9fe" opacity=".95"/>
+  <rect x="143" y="304" width="586" height="28" rx="10" fill="#c6b7da" opacity=".62"/>
+  <rect x="143" y="350" width="480" height="28" rx="10" fill="#c6b7da" opacity=".36"/>
+  <rect x="143" y="424" width="168" height="54" rx="16" fill="#8b5cf6" filter="url(#glow)"/>
+  <rect x="336" y="424" width="168" height="54" rx="16" fill="none" stroke="#ede9fe" stroke-opacity=".45"/>
+  <rect x="716" y="244" width="196" height="232" rx="26" fill="#ede9fe" opacity=".08" stroke="#c6b7da" stroke-opacity=".3"/>
+  <path d="M748 422L793 344L826 389L856 320L905 422Z" fill="url(#silver)" opacity=".88"/>
+  <g stroke="#c084fc" stroke-width="2" opacity=".7"><path d="M92 660H274"/><path d="M826 64h180"/><path d="M870 618h140"/><path d="M50 102h90"/></g>
+  <text x="143" y="552" fill="#ede9fe" font-family="Arial" font-size="26" font-weight="700">Premium Website System</text>
+  <text x="143" y="590" fill="#c6b7da" font-family="Arial" font-size="18">CMS • UI/UX • Automation • Conversion</text>
+</svg>

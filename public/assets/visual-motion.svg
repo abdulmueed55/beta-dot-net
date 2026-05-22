@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720">
+  <rect width="1100" height="720" rx="42" fill="#0c0614"/>
+  <g opacity=".22" stroke="#c084fc"><path d="M0 180h1100M0 360h1100M0 540h1100M220 0v720M440 0v720M660 0v720M880 0v720"/></g>
+  <rect x="98" y="86" width="904" height="548" rx="34" fill="#171021" stroke="#c6b7da" stroke-opacity=".32"/>
+  <circle cx="550" cy="360" r="135" fill="#8b5cf6" opacity=".25"/><polygon points="520,286 520,434 654,360" fill="#ede9fe"/>
+  <rect x="148" y="134" width="184" height="56" rx="14" fill="#c084fc" opacity=".28"/><rect x="148" y="224" width="240" height="26" rx="10" fill="#ede9fe" opacity=".72"/><rect x="148" y="274" width="180" height="26" rx="10" fill="#c6b7da" opacity=".42"/>
+  <rect x="760" y="134" width="190" height="360" rx="28" fill="#ede9fe" opacity=".07" stroke="#c084fc" stroke-opacity=".4"/>
+  <path d="M790 466h130" stroke="#ede9fe" stroke-width="14" stroke-linecap="round"/><path d="M790 422h84" stroke="#8b5cf6" stroke-width="14" stroke-linecap="round"/><path d="M790 378h130" stroke="#c6b7da" stroke-width="14" stroke-linecap="round"/>
+  <text x="148" y="568" fill="#ede9fe" font-family="Arial" font-weight="800" font-size="42">Video & Motion Ads</text>
+  <text x="148" y="606" fill="#c6b7da" font-family="Arial" font-size="18">Reels • Shorts • Promos • Animated Launches</text>
+</svg>

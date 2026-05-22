@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720">
+  <defs><pattern id="p" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#c084fc" opacity=".35"/></pattern></defs>
+  <rect width="1100" height="720" rx="46" fill="#12091e"/><rect width="1100" height="720" rx="46" fill="url(#p)"/>
+  <circle cx="790" cy="262" r="190" fill="#8b5cf6" opacity=".14"/><circle cx="410" cy="432" r="230" fill="#c084fc" opacity=".09"/>
+  <rect x="94" y="88" width="320" height="510" rx="34" fill="#ede9fe" opacity=".92"/>
+  <rect x="454" y="88" width="552" height="124" rx="30" fill="#1f1530" stroke="#c6b7da" stroke-opacity=".22"/>
+  <rect x="454" y="250" width="246" height="348" rx="30" fill="#1f1530" stroke="#c6b7da" stroke-opacity=".22"/>
+  <rect x="738" y="250" width="268" height="348" rx="30" fill="#1f1530" stroke="#c6b7da" stroke-opacity=".22"/>
+  <path d="M174 464L254 204L332 464H280L266 409H238L224 464Z" fill="#0f0818"/>
+  <path d="M546 338h280" stroke="#ede9fe" stroke-width="24" stroke-linecap="round" opacity=".7"/><path d="M546 402h190" stroke="#c084fc" stroke-width="24" stroke-linecap="round"/><path d="M546 466h320" stroke="#c6b7da" stroke-width="24" stroke-linecap="round" opacity=".6"/>
+  <text x="504" y="166" fill="#ede9fe" font-family="Arial" font-size="42" font-weight="800">Brand Identity System</text>
+  <text x="104" y="656" fill="#c6b7da" font-family="Arial" font-size="20">Logo • Design • Social • Creative Direction</text>
+</svg>
